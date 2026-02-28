@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page</title> <!-- Сайт об изготовлении полноразмерных макетов автоспортивной техники на заказ -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="middle-bkg"> <!-- Центральная страница -->
+        <div class="top-buttons"> <!-- Верхний блок с кнопками -->
+            <button class="top-button">
+                <p>О нас</p>
+            </button>
+            <button class="top-button">
+                <p>Цены</p>
+            </button>
+            <button class="order-button">
+                <p>Заказать</p>
+            </button>
+            <button class="top-button">
+                <p>Наша мастерская</p>
+            </button>
+        </div>
+        <div class = "content-wrapper"> <!-- Центральный блок с 3 под-блоками -->
+            <aside class="main-content-left">
+                    
+                <a href="/content/none">Изготовление</a>
+                <a href="/content/none">Возможные варианты техники</a>
+                <a href="/content/none">Делаем ли мы что либо кроме автоспортивных автомобилей?</a>
+                <a href="/content/none">Примеры полноразмерных макетов военной техники</a>
+                <a href="/content/none">Об изготовлении</a>
+                <ul>
+                    <li><a href="/content/none">Примеры работ</a></li>
+                    <li><a href="/content/none">Возможные варианты техники</a></li>
+                    <li><a href="/content/none">Делаем ли мы что либо кроме автоспортивных автомобилей?</a></li>
+                    <li><a href="/content/none">Примеры полноразмерных макетов военной техники</a></li>
+                    <li><a href="/content/none">Об изготовлении</a></li>
+                </ul>
+            </aside>
+            <main class="main-content-middle">
+                <h1> 42 Maker's Lab</h1>
+                <p>Кто мы? Мы компания которая трали вали в рот ебали, что нибудь написать типо краткое описание корпы</p>
+
+                <p>Чем мы занимаемся? Мы изготавливаем макеты автоспортивной техники в полную величину, по спец заказу можем изготовить макет военной техники(за доп плату)</p>
+                
+            </main>
+            <aside class="main-content-right">
+                <div class="block-of-add">
+                    <h3>Мpазь от выпадения печени</h1>
+                    <h4>ВСЕГО 228К долларов!!!</h2>
+                    <h5>УСПЕЙ ЗАБРАТЬ ПОКА ЕГО НЕ ИЗОБРЕЛИ!!!</h2>
+                </div>
+            </aside>
+        </div>
+    </div>
+    <script>
+        let order_button = document.querySelector(".order-button");
+        let other_buttons = document.querySelector(".top-button");
+        order_button.addEventListener("click", ()=>{
+            window.location.href = "/order";
+        });
+        other_buttons.addEventListener("click", async ()=>{
+            let responce = await window.fetch("/api/funny_text_notworking_buttons", (responce=>{
+                res
+            })
+            
+        })
+    </script>
+</body>
+</html>
