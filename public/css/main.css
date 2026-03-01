@@ -32,6 +32,13 @@ body {
     height: 100px;
     font-size:200%;
 }
+.masterskaya-button{
+    color: blue;
+    background-color: orange;
+    width: 25%;
+    height: 100px;
+    font-size:200%;
+}
 
 .content-wrapper{
     height: 1000px;

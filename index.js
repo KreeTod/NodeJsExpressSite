@@ -29,8 +29,14 @@ app.get("/about", (request, responce) =>{
 })
 
 app.get("/api/funny_text_notworking_buttons", (request, responce) =>{
-    responce.status(200).get("No No No No No No No No No No No No No No No No No No No")
-    console.log("fku")
+    Get_fun_output();
+    responce.status(200).send("Transmitting is Done");
+    console.log("Worked - /api/funny_text_notworking_buttons ");
+})
+
+app.put("/api/create_an_order", (request, responce) =>{
+    responce.status(200).send("Something created succsesfully");
+    console.log("Imagine as if u put something in json file");
 })
 
 
@@ -41,3 +47,14 @@ app.use((request, responce) =>{
 app.listen(PORT,()=>{
     console.log(`Server is running at port ${PORT}`)
 })
+
+
+
+
+
+function Get_fun_output(){
+    for (const item of funny_output){
+        console.log(item.text)
+    }
+    return 0
+}
